@@ -2,7 +2,7 @@
 
 Type: Integer
 
-Default: 150
+Default: 135
 
 Example: `-Dio.github._4drian3d.signedvelocity.timeout=200`
 
