@@ -4,9 +4,9 @@
 
 Type: Integer
 
-Default: 135
+Default: 20
 
-Example: `-Dio.github._4drian3d.signedvelocity.timeout=200`
+Example: `-Dio.github._4drian3d.signedvelocity.timeout=100`
 
 
 ### `io.github._4drian3d.signedvelocity.checkForLocalChat`
